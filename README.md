@@ -49,3 +49,12 @@ nova-calculator/
 ## Attribution
 
 This is an independent implementation inspired by the common React calculator project format. It is not a fork or a copy of the linked repository. The layout, styling, state handling, expression parser, and added features in this version are newly written for this project.
+
+## Nova Calculator
+
+A modern, responsive calculator built with React and Vite, featuring keyboard support, calculation history, live preview, and dark/light themes.
+
+- **Live Demo:** [Open Calculator](https://calculator-nova.vercel.app/)
+- **Source Code:** [GitHub Repository](https://github.com/aroteashok2-commits/Calculator-NOVA)
+- **Tech Stack:** React · JavaScript · Vite · CSS
+
